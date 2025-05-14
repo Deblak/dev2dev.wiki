@@ -16,7 +16,7 @@ Find all the documentation on the project design here.
 <img src="https://github.com/user-attachments/assets/dfaf6b12-6a83-4658-9aa5-018605662679" alt="mld mai" width="900">
 
 ## MPD
-```
+```sql
 CREATE TABLE t_notification_types(
    type_name VARCHAR(50),
    PRIMARY KEY(type_name)
