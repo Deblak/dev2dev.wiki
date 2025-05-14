@@ -12,7 +12,7 @@ Find all the documentation on the project design here.
 ## MCD
 <img src="https://github.com/user-attachments/assets/40413e2e-88e8-44db-b57c-4e8894b7ac6f" alt="mcd mai" width="900">
 
-## MLD
+## MLD-R
 <img src="https://github.com/user-attachments/assets/dfaf6b12-6a83-4658-9aa5-018605662679" alt="mld mai" width="900">
 
 ## MPD
@@ -87,5 +87,8 @@ CREATE TABLE t_articles_accounts(
 
 ```
 
+#### DML script
+Please, consult our read me to init `dev2dev` for better conditions.
+> [readme](https://github.com/Deblak/dev2dev/blob/dev/README.md)
 
 ------
