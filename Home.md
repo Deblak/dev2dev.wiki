@@ -102,3 +102,6 @@ Please, consult our read me to init `dev2dev` for better conditions.
 > [readme](https://github.com/Deblak/dev2dev/blob/dev/README.md)
 
 ------
+
+### Diagramme de classe
+<img width="1230" alt="Capture d’écran 2025-05-15 à 12 20 15" src="https://github.com/user-attachments/assets/133a6c3d-a45b-42dc-8869-6ca2695accb3" />
