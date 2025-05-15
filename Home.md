@@ -10,10 +10,11 @@ Find all the documentation on the project design here.
 ------
 
 ## MCD
-<img src="https://github.com/user-attachments/assets/40413e2e-88e8-44db-b57c-4e8894b7ac6f" alt="mcd mai" width="900">
+<img width="1230" alt="Capture d’écran 2025-05-15 à 12 20 15" src="https://github.com/user-attachments/assets/7eff30ad-73a8-441f-991b-e6a54f87b2b3" />
+
 
 ## MLD-R
-<img src="https://github.com/user-attachments/assets/dfaf6b12-6a83-4658-9aa5-018605662679" alt="mld mai" width="900">
+<img width="1238" alt="Capture d’écran 2025-05-15 à 12 20 54" src="https://github.com/user-attachments/assets/80cb94a0-2d17-4b21-b6bd-1a855eaaa03c" />
 
 ## MPD
 ```sql
