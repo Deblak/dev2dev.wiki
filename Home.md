@@ -18,9 +18,12 @@ Find all the documentation on the project design here.
 
 ## MPD
 ```sql
-CREATE TABLE t_notification_types(
-   type_name VARCHAR(50),
-   PRIMARY KEY(type_name)
+CREATE TABLE t_roles(
+   name VARCHAR(10),
+   role_default VARBINARY(50),
+   username VARCHAR(255) NOT NULL,
+   PRIMARY KEY(name),
+   FOREIGN KEY(username) REFERENCES t_accounts(username)
 );
 
 CREATE TABLE t_accounts(
@@ -40,23 +43,6 @@ CREATE TABLE t_verification_tokens(
    FOREIGN KEY(username) REFERENCES t_accounts(username)
 );
 
-CREATE TABLE t_providers(
-   rss_link VARCHAR(2300),
-   title VARCHAR(200) NOT NULL,
-   description VARCHAR(1000) NOT NULL,
-   last_date_updated DATETIME,
-   PRIMARY KEY(rss_link),
-   UNIQUE(title)
-);
-
-CREATE TABLE t_roles(
-   name VARCHAR(10),
-   role_default VARBINARY(50),
-   username VARCHAR(255) NOT NULL,
-   PRIMARY KEY(name),
-   FOREIGN KEY(username) REFERENCES t_accounts(username)
-);
-
 CREATE TABLE t_articles(
    rss_link VARCHAR(2300),
    link VARCHAR(50),
@@ -66,6 +52,11 @@ CREATE TABLE t_articles(
    title VARCHAR(50),
    PRIMARY KEY(rss_link, link),
    FOREIGN KEY(rss_link) REFERENCES t_providers(rss_link)
+);
+
+CREATE TABLE t_notification_types(
+   type_name VARCHAR(50),
+   PRIMARY KEY(type_name)
 );
 
 CREATE TABLE t_account_notification_type(
@@ -84,6 +75,24 @@ CREATE TABLE t_articles_accounts(
    PRIMARY KEY(username, rss_link, link),
    FOREIGN KEY(username) REFERENCES t_accounts(username),
    FOREIGN KEY(rss_link, link) REFERENCES t_articles(rss_link, link)
+);
+
+CREATE TABLE t_articles_read_by_accounts(
+   username VARCHAR(255),
+   rss_link VARCHAR(2300),
+   PRIMARY KEY(username, rss_link, link),
+   FOREIGN KEY(username) REFERENCES t_accounts(username),
+   FOREIGN KEY(rss_link, link) REFERENCES t_articles(rss_link, link)
+);
+   
+
+CREATE TABLE t_providers(
+   rss_link VARCHAR(2300),
+   title VARCHAR(200) NOT NULL,
+   description VARCHAR(1000) NOT NULL,
+   last_date_updated DATETIME,
+   PRIMARY KEY(rss_link),
+   UNIQUE(title)
 );
 
 ```
